@@ -179,3 +179,14 @@ footer p{grid-column:1/-1;font-size:.9rem;color:var(--suave);border-top:1px soli
 }
 @media(max-width:420px){header .b{padding:8px 14px;font-size:.92rem}.logo img{width:142px}form{grid-template-columns:1fr}.acoes .b{flex:1 1 auto}}
 @media(max-width:350px){.logo img{width:112px}header .c{gap:6px}}
+
+/* redes sociais e WhatsApp: passagem suave */
+.redes a,.zap{transition:background-color .35s ease,transform .35s cubic-bezier(.3,1.5,.5,1),box-shadow .35s ease}
+.redes svg,.zap svg{transition:transform .35s cubic-bezier(.3,1.5,.5,1)}
+.redes a:hover,.redes a:focus-visible{background:var(--verm-b);transform:translateY(-4px);box-shadow:0 8px 18px rgba(10,30,70,.22)}
+.redes a:hover svg,.redes a:focus-visible svg{transform:scale(1.14)}
+.redes a:focus-visible,.zap:focus-visible{border-radius:50%}
+.zap:hover,.zap:focus-visible{background:#0f7a40;transform:translateY(-4px) scale(1.05);box-shadow:0 10px 24px rgba(10,30,70,.34)}
+.zap:hover svg{transform:rotate(-8deg) scale(1.08)}
+.redes a:active,.zap:active{transform:scale(.94);transition-duration:.12s}
+@media(prefers-reduced-motion:reduce){.redes a,.zap,.redes svg,.zap svg{transition:background-color .35s ease;transform:none!important}}
