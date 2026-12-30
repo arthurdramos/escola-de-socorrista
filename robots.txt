@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://escoladesocorrista.com.br/sitemap.xml
