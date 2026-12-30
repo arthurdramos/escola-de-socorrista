@@ -190,3 +190,5 @@ footer p{grid-column:1/-1;font-size:.9rem;color:var(--suave);border-top:1px soli
 .zap:hover svg{transform:rotate(-8deg) scale(1.08)}
 .redes a:active,.zap:active{transform:scale(.94);transition-duration:.12s}
 @media(prefers-reduced-motion:reduce){.redes a,.zap,.redes svg,.zap svg{transition:background-color .35s ease;transform:none!important}}
+.cred{display:flex;flex-wrap:wrap;gap:6px 24px}.cred a{font-weight:700}
+@media(max-width:1060px){.cred{padding-right:76px}}
