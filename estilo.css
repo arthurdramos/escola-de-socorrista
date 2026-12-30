@@ -195,6 +195,9 @@ footer p{grid-column:1/-1;font-size:.9rem;color:var(--suave);border-top:1px soli
 .por{display:inline-flex;justify-content:center;flex-wrap:wrap;align-items:center;gap:0 8px}
 .acenou{display:inline-flex;align-items:center;gap:6px;min-height:44px;font:800 1.2rem/1.15 Poppins,system-ui,sans-serif;color:#1b2a41;text-decoration:none}
 .acenou b{font-weight:800;color:#ff6b3d}
+.acenou,.acenou b{transition:color .2s}
+.acenou:hover,.acenou:focus-visible{color:#ff6b3d}
+.acenou:hover b,.acenou:focus-visible b{color:#1b2a41}
 .mao{display:inline-block;transform-origin:70% 80%}
 @media(prefers-reduced-motion:no-preference){.mao{animation:acenar 2.4s ease-in-out infinite}}
 @keyframes acenar{0%,60%,100%{transform:rotate(0)}10%,30%{transform:rotate(16deg)}20%,40%{transform:rotate(-8deg)}}
