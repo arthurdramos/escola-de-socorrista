@@ -190,5 +190,15 @@ footer p{grid-column:1/-1;font-size:.9rem;color:var(--suave);border-top:1px soli
 .zap:hover svg{transform:rotate(-8deg) scale(1.08)}
 .redes a:active,.zap:active{transform:scale(.94);transition-duration:.12s}
 @media(prefers-reduced-motion:reduce){.redes a,.zap,.redes svg,.zap svg{transition:background-color .35s ease;transform:none!important}}
-.cred{display:flex;flex-wrap:wrap;gap:6px 24px}.cred a{font-weight:700}
-@media(max-width:1060px){.cred{padding-right:76px}}
+.cred{display:flex;flex-wrap:wrap;align-items:center;gap:6px 24px}
+@media(max-width:1060px){footer .cred{padding-inline:64px}}
+.por{display:inline-flex;justify-content:center;flex-wrap:wrap;align-items:center;gap:0 8px}
+.acenou{display:inline-flex;align-items:center;gap:6px;min-height:44px;font:800 1.2rem/1.15 Poppins,system-ui,sans-serif;color:#1b2a41;text-decoration:none}
+.acenou b{font-weight:800;color:#ff6b3d}
+.mao{display:inline-block;transform-origin:70% 80%}
+@media(prefers-reduced-motion:no-preference){.mao{animation:acenar 2.4s ease-in-out infinite}}
+@keyframes acenar{0%,60%,100%{transform:rotate(0)}10%,30%{transform:rotate(16deg)}20%,40%{transform:rotate(-8deg)}}
+/* rodapé centralizado */
+footer .c{grid-template-columns:minmax(0,1fr);justify-items:center;gap:20px;text-align:center}
+footer nav{justify-content:center}
+footer .cred{width:100%;flex-direction:column;justify-content:center;gap:8px}
